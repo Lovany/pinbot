@@ -1,0 +1,6 @@
+.env
+pinbot.db
+pinbot.db-shm
+pinbot.db-wal
+.venv/
+__pycache__/
