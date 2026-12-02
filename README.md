@@ -50,7 +50,7 @@ https://discord.com/oauth2/authorize?client_id=APPLICATION_ID&scope=bot+applicat
 ## Шаг 3. Установка и запуск
 
 ```
-git clone https://github.com/ВАШ_НИК/pinbot.git
+git clone https://github.com/Lovany/pinbot.git
 cd pinbot
 python -m venv .venv
 ```
@@ -168,4 +168,4 @@ pinbot/
 
 ## Лицензия
 
-Укажите здесь выбранную лицензию, например MIT.
+Проект распространяется на условиях лицензии [MIT](https://github.com/Lovany/pinbot/blob/main/LICENSE)
